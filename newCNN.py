@@ -31,8 +31,10 @@ start = time.time()
 
 # create lists of training and validation cutouts, as well as corresponding labels, for those cutouts with robust human classification
 
-rootCNN = "/home/edi/Desktop/Iye-san/"
-root = "/home/edi/Dropbox/Iye-san/"
+#rootCNN = "/home/edi/Desktop/Iye-san/"
+rootCNN = "/home/cerusu/trainingUbuntu/"
+#root = "/home/edi/Dropbox/Iye-san/"
+root = "/mnt/c/Users/eduar/Dropbox/Iye-san/"
 root_train_S = rootCNN + "training_S/"
 root_train_Z = rootCNN + "training_Z/"
 root_train_E = rootCNN + "training_E/"
@@ -142,7 +144,7 @@ print("Ran in {} seconds".format(time.time() - start))
 
 # Use the CNN to make predictions
 
-#model1 = load_model(rootCNN+'CNN/lastepoch.h5') 
+#model1 = load_model(rootCNN+'CNN/lastepoch.h5')
 f1=open('CNNpredictions.cat','w')
 id = accept_val
 for i in range(len(id)):
@@ -155,5 +157,3 @@ for i in range(len(id)):
 	f1.write(text)
 f1.close()
 print("Ran in {} seconds".format(time.time() - start))
-
-
