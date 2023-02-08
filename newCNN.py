@@ -34,12 +34,17 @@ start = time.time()
 #rootCNN = "/home/edi/Desktop/Iye-san/"
 rootCNN = "/home/cerusu/trainingUbuntu/"
 #root = "/home/edi/Dropbox/Iye-san/"
-root = "/mnt/c/Users/eduar/Dropbox/Iye-san/"
+root = "/home/cerusu/trainingUbuntu/results/"
 root_train_S = rootCNN + "training_S/"
 root_train_Z = rootCNN + "training_Z/"
 root_train_E = rootCNN + "training_E/"
 root_val = root + "validation/"
 accept = root + "agreement_classifiers.lst"
+os.system(f'mkdir {root}')
+os.system(f'mkdir {root_train_S}')
+os.system(f'mkdir {root_train_Z}')
+os.system(f'mkdir {root_train_E}')
+os.system(f'mkdir {root_val}')
 os.chdir(root)
 
 # augmented training set
